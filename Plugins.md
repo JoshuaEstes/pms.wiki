@@ -16,3 +16,24 @@ NOTE: $PMS_PLUGIN = name of plugin, ex "vim"; $PMS_SHELL = shell being used, ex 
 NOTES:
 * User Documentation will go in the `docs/` directory in the project's root directory
 * Developer Documentation should go in the code and can be included in `docs/` or the plugin's `docs/` directory
+
+# Loading
+When a user opens a new session, it will load all the plugins and plugin files will be loaded in the following order:
+1. `$PMS_PLUGIN.plugin.sh`
+2. `$PMS_PLUGIN.plugin.$PMS_SHELL`
+
+# Enabled via PMS Manager
+When a user runs `pms plugin enable $PMS_PLUGIN`, files will be loaded in this order:
+1. `install.sh`
+2. `$PMS_PLUGIN.plugin.sh`
+3. `$PMS_PLUGIN.plugin.$PMS_SHELL`
+
+# Disabled via PMS Manager
+When a user runs `pms plugin disable $PMS_PLUGIN`, files will be loaded in this order:
+1. `uninstall.sh`
+
+# Updated via PMS Manager
+When a user runs `pms plugin update $PMS_PLUGIN` OR `pms upgrade`, files will be loaded in this order:
+1. `update.sh`
+2. `$PMS_PLUGIN.plugin.sh`
+3. `$PMS_PLUGIN.plugin.$PMS_SHELL`
