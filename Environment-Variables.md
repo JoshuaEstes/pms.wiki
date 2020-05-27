@@ -17,10 +17,12 @@
 
 # env file loading order
 Loading env files is done in a way that it's easy to overwrite any environment variable.
-1. `~/.env`
-2. `~/.env.$PMS_SHELL`
-3. `~/.env.local`
-4. `~/.env.$PMS_SHELL.local`
+1. `env` file (if available) from enabled plugins via `$PMS` directory
+2. `env` file (if available) from enabled plugins via `$PMS_LOCAL` directory
+3. `~/.env`
+4. `~/.env.$PMS_SHELL`
+5. `~/.env.local`
+6. `~/.env.$PMS_SHELL.local`
 
 NOTES:
 * All env files are optional, PMS will not notify the user if any of these are not found
