@@ -2,8 +2,10 @@ Files & Directories in a plugin's directory
 NOTE: $PMS_PLUGIN = name of plugin, ex "vim"; $PMS_SHELL = shell being used, ex "bash", "zsh", etc.
 * `bin/` Included if the plugin has any binaries or scripts included
 * `docs/` If you want to include any documentation for the plugin. User Documentation is required, Developer Documentation should be included in code
+* `env` contains environment variables used by your plugin.
+  * NOTE: User can overwrite these, reference [[Environment Variables|Environment Variables]]
 * `$PMS_PLUGIN.plugin.sh` contains general shellcode
-  * Best Practice: This file should contain environment variables and aliases
+  * Best Practice: This file should contain aliases
 * `$PMS_PLUGIN.plugin.$PMS_SHELL` will contain specific code for the shell being used
 * `install.sh` runs when a plugin is enabled using the PMS Manager
 * `uninstall.sh` runs when a plugin is disabled using the PMS Manager
