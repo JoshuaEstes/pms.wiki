@@ -9,3 +9,5 @@
 * [[Dotfiles|Dotfiles]]
   * @todo How to manage and create various dotfiles
 * [[RFCs|RFCs]] - Discussions on potention features and functionality
+* [[Contributing|Contributing]] - Start contributing to the project
+* [[Standards|Standards]] - Coding Standards, etc.
