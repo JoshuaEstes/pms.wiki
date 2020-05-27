@@ -9,6 +9,9 @@ NOTE: $PMS_PLUGIN = name of plugin, ex "vim"; $PMS_SHELL = shell being used, ex 
 * `aliases.$PMS_SHELL` will contain specific shell aliases
 * `completions.sh` contains generic shell completions
 * `completions.$PMS_SHELL` has specific shell completions
+* `install.sh` runs when a plugin is enabled using the PMS Manager
+* `uninstall.sh` runs when a plugin is disabled using the PMS Manager
+* `update.sh` runs when a user updates a plugin using the PMS Manager or when a user upgrades PMS
 
 NOTES:
 * User Documentation will go in the `docs/` directory in the project's root directory
