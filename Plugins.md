@@ -1,6 +1,7 @@
 Files & Directories in a plugin's directory
 NOTE: $PMS_PLUGIN = name of plugin, ex "vim"; $PMS_SHELL = shell being used, ex "bash", "zsh", etc.
 * `bin/` Included if the plugin has any binaries or scripts included
+* `docs/` If you want to include any documentation for the plugin. User Documentation is required, Developer Documentation should be included in code
 * `$PMS_PLUGIN.plugin.sh` contains general shell code
 * `$PMS_PLUGIN.plugin.$PMS_SHELL` will contain specific code for the shell being used
 * `env` has environmental variables that this plugin uses
