@@ -1,11 +1,12 @@
 * [[Home|Home]]
 * PMS Framework
-  * Getting Started
+  * [[Getting Started|PMS Framework]]
+  * [[Environment Variables|Environment Variables]]
   * Libraries
   * Templates
 * Themes
-  * Getting Started
+  * [[Getting Started|Themes]]
 * Plugins
-  * Getting Started
+  * [[Getting Started|Plugins]]
 * Code of Conduct
 * Contributing
