@@ -10,3 +10,4 @@
   * [[Getting Started|Plugins]]
 * Code of Conduct
 * Contributing
+* [[Support|Support]]
