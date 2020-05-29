@@ -1,4 +1,4 @@
-* PMS
+* [[PMS Framework|PMS Framework]]
 * [[Themes|Themes]]
 * [[Plugins|Plugins]]
 * [[Environment Variables|Environment Variables]]
