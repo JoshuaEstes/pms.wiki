@@ -4,10 +4,10 @@
   * [[Environment Variables|Environment Variables]]
   * Libraries
   * Templates
-* Themes
-  * [[Getting Started|Themes]]
 * Plugins
   * [[Getting Started|Plugins]]
+* Themes
+  * [[Getting Started|Themes]]
 * Code of Conduct
 * Contributing
 * [[Support|Support]]
