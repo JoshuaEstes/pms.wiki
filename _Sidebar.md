@@ -4,6 +4,7 @@
   * [[Environment Variables|Environment Variables]]
   * Libraries
   * Templates
+  * Commands
 * Plugins
   * [[Getting Started|Plugins]]
 * Themes
